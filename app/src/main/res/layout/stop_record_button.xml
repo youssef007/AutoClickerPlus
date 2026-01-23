@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageButton
+        android:id="@+id/btnStopRecord"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@drawable/ic_stop_record"
+        android:background="@drawable/stop_button_background_ripple"
+        android:contentDescription="Stop Recording"
+        android:scaleType="center"
+        android:padding="12dp" />
+
+</FrameLayout>

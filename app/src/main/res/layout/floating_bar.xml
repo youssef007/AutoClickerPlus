@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floatingBarContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bar_background"
+    android:padding="8dp">
+
+    <!-- Profile Buttons (always visible) -->
+    <LinearLayout
+        android:id="@+id/profileButtonsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- EXPANDED CONTROLS (hidden by default) -->
+    <LinearLayout
+        android:id="@+id/expandedContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:gravity="center">
+
+        <!-- Settings Button -->
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/icon_bg"
+            android:src="@android:drawable/ic_menu_preferences"
+            android:tint="#2196F3"
+            android:scaleType="centerInside"
+            android:contentDescription="Edit Profile"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Add New Profile + -->
+        <ImageButton
+            android:id="@+id/btnAddProfile"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/icon_bg"
+            android:src="@android:drawable/ic_input_add"
+            android:tint="#4CAF50"
+            android:scaleType="centerInside"
+            android:contentDescription="Add Profile"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Delete Profile - -->
+        <ImageButton
+            android:id="@+id/btnDeleteProfile"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/icon_bg"
+            android:src="@android:drawable/ic_menu_delete"
+            android:tint="#FF4444"
+            android:scaleType="centerInside"
+            android:contentDescription="Delete Profile"
+            android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+
+    <!-- Close X Button (always visible) -->
+    <ImageButton
+        android:id="@+id/btnClose"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="#FF4444"
+        android:scaleType="centerInside"
+        android:contentDescription="Close"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Expand/Shrink Toggle Button (always visible, changes icon) -->
+    <ImageButton
+        android:id="@+id/btnExpandToggle"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="@drawable/icon_bg"
+        android:src="@drawable/ic_expand_arrow"
+        android:scaleType="centerInside"
+        android:contentDescription="Expand/Shrink"/>
+
+</LinearLayout>

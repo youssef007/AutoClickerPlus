@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Start point dot -->
+    <FrameLayout
+        android:id="@+id/startDot"
+        android:layout_width="60dp"
+        android:layout_height="60dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/red_dot"/>
+
+        <TextView
+            android:id="@+id/startNumber"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:shadowColor="#000000"
+            android:shadowRadius="3"/>
+    </FrameLayout>
+
+    <!-- Drag line (will be drawn programmatically) -->
+    <View
+        android:id="@+id/dragLine"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="#88FF0000"/>
+
+    <!-- End point arrow -->
+    <ImageView
+        android:id="@+id/endArrow"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_send"
+        android:tint="#FF0000"/>
+</FrameLayout>

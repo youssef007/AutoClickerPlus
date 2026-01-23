@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bar_background"
+    android:padding="12dp"
+    android:gravity="center">
+
+    <ImageButton
+        android:id="@+id/btnDoneEdit"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_save"
+        android:tint="#4CAF50"
+        android:scaleType="centerInside"
+        android:contentDescription="Done Editing"
+        android:layout_marginEnd="8dp"/>
+
+    <ImageButton
+        android:id="@+id/btnCancelEdit"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="#FF4444"
+        android:scaleType="centerInside"
+        android:contentDescription="Cancel Edit"/>
+
+</LinearLayout>

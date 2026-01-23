@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scatteredMenuContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bar_background"
+    android:padding="12dp"
+    android:visibility="gone"
+    android:elevation="8dp">
+
+    <!-- Settings Button -->
+    <ImageButton
+        android:id="@+id/btnMenuSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_preferences"
+        android:tint="#2196F3"
+        android:scaleType="centerInside"
+        android:contentDescription="Edit Profile"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Add New Profile + -->
+    <ImageButton
+        android:id="@+id/btnMenuAdd"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_input_add"
+        android:tint="#4CAF50"
+        android:scaleType="centerInside"
+        android:contentDescription="Add Profile"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Delete Profile - -->
+    <ImageButton
+        android:id="@+id/btnMenuDelete"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_delete"
+        android:tint="#FF4444"
+        android:scaleType="centerInside"
+        android:contentDescription="Delete Profile"
+        android:layout_gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:background="#4CAF50"
+        android:layout_gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Close X -->
+    <ImageButton
+        android:id="@+id/btnMenuClose"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="#FF4444"
+        android:scaleType="centerInside"
+        android:contentDescription="Close"
+        android:layout_gravity="center"/>
+
+</LinearLayout>

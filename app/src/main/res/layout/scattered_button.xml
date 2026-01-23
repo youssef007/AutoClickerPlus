@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- For profile buttons (shows text) -->
+    <Button
+        android:id="@+id/scatteredTextButton"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/scattered_profile_button"
+        android:textSize="12sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:padding="0dp"
+        android:visibility="gone"/>
+
+    <!-- For icon buttons (settings, menu, etc) -->
+    <ImageButton
+        android:id="@+id/scatteredIconButton"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/icon_bg"
+        android:scaleType="centerInside"
+        android:contentDescription="Scattered Button"
+        android:visibility="gone"/>
+
+</FrameLayout>

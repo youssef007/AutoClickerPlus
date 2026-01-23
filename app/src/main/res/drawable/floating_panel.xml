@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bar_background"
+    android:padding="8dp">
+
+    <!-- Button Container for Profile Buttons -->
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+        <!-- Profile buttons added dynamically -->
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:background="#4CAF50"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Close Button -->
+    <ImageButton
+        android:id="@+id/closeButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="#FF4444"
+        android:scaleType="centerInside"
+        android:contentDescription="Close"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Menu Button -->
+    <ImageButton
+        android:id="@+id/menuButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:background="@drawable/icon_bg"
+        android:src="@android:drawable/ic_menu_manage"
+        android:tint="#4CAF50"
+        android:scaleType="centerInside"
+        android:contentDescription="Menu"/>
+
+</LinearLayout>
